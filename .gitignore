@@ -161,3 +161,14 @@ cython_debug/
 
 # Sensitive credentials
 superuser_credentials.json
+
+# Hackathon Exclusions
+/agents/a2a-github-agent
+/agents/a2a-translator
+/agents/XPosts
+/agents/XPosts_clean
+/agents/a2a-compliance-checker.zip
+/agents/a2a-github-agent.zip
+/agents/a2a-translator.zip
+/agents/XPosts_clean.zip
+/agents/XPosts.zip

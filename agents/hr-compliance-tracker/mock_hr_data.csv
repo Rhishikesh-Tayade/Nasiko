@@ -1,0 +1,12 @@
+name,email,manager_email,manager_name,training_status,days_overdue
+Raj Malhotra,adityavjkhalkar14@gmail.com,manager1@example.com,Manager 1,completed,0
+Suyash,suydeerat@gmail.com,manager1@example.com,Manager 1,pending,5
+Charlie Brown,charlie@example.com,manager2@example.com,Manager 2,pending,15
+Diana Prince,diana@example.com,manager2@example.com,Manager 2,completed,0
+Kira,kiraofthenote@gmail.com,tgm.suyash@gmail.com,AureshSuyash,pending,22
+Fiona Gallagher,fiona@example.com,manager3@example.com,Manager 3,completed,0
+George Costanza,george@example.com,manager1@example.com,Manager 1,pending,2
+Helen Troy,helen@example.com,manager2@example.com,Manager 2,completed,0
+Ivan Drago,ivan@example.com,manager3@example.com,Manager 3,pending,30
+Julia Roberts,julia@example.com,manager1@example.com,Manager 1,completed,0
+Kevin Hart,kevin@example.com,manager2@example.com,Manager 2,pending,8

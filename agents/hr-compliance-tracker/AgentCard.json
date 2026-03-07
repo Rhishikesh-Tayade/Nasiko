@@ -1,0 +1,58 @@
+{
+    "protocolVersion": "0.2.9",
+    "name": "HR Compliance Tracker",
+    "description": "Intelligent HR assistant that automates training compliance tracking. It monitors employee progress, sends personalized reminders, and escalates severely overdue tasks to managers to ensure 100% organizational compliance. Built with LangGraph.",
+    "url": "http://localhost:5000/",
+    "preferredTransport": "JSONRPC",
+    "provider": {
+        "organization": "Nasiko AI Labs",
+        "url": "https://github.com/Nasiko-Labs/nasiko"
+    },
+    "iconUrl": "http://localhost:5000/icon.png",
+    "version": "1.0.0",
+    "documentationUrl": "http://localhost:5000/docs",
+    "capabilities": {
+        "streaming": true,
+        "pushNotifications": false,
+        "stateTransitionHistory": true,
+        "chat_agent": true
+    },
+    "securitySchemes": {},
+    "security": [],
+    "defaultInputModes": [
+        "text/plain"
+    ],
+    "defaultOutputModes": [
+        "text/plain"
+    ],
+    "skills": [
+        {
+            "id": "compliance-tracking",
+            "name": "HR Compliance Tracking",
+            "description": "Monitors employee mandatory training, sends automated reminders, and handles manager escalations for overdue items.",
+            "tags": [
+                "hr",
+                "compliance",
+                "training",
+                "reminders",
+                "audit"
+            ],
+            "examples": [
+                "Who is currently non-compliant with their training?",
+                "Send reminders to all employees who are overdue.",
+                "Escalate severely overdue training to the appropriate managers.",
+                "Show me the overall completion statistics for compliance training."
+            ],
+            "inputModes": [
+                "application/json",
+                "text/plain"
+            ],
+            "outputModes": [
+                "application/json",
+                "text/plain"
+            ]
+        }
+    ],
+    "supportsAuthenticatedExtendedCard": false,
+    "signatures": []
+}

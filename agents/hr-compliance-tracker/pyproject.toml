@@ -1,0 +1,28 @@
+[project]
+name = "compliance-tracker-agent"
+version = "1.0.0"
+description = "A compliance tracking agent for A2A"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "a2a-sdk[http-server]>=0.3.0",
+    "openai>=1.57.0",
+    "pydantic>=2.11.4",
+    "python-dotenv>=1.1.0",
+    "uvicorn>=0.34.2",
+    "starlette>=0.36.3",
+    "click>=8.1.8",
+    "pandas>=2.1.0",
+    "httpx>=0.28.1",
+    "langchain>=0.2.0,<0.3.0",
+    "langchain-openai>=0.1.0,<0.2.0",
+    "langchain-community>=0.2.0,<0.3.0",
+    "langgraph>=0.2.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

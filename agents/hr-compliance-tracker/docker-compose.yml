@@ -1,0 +1,16 @@
+services:
+  agent:
+    build: .
+    ports:
+      - "5000:5000"
+    environment:
+      - OPENAI_API_KEY=${OPENAI_API_KEY}
+    volumes:
+      - ./src:/app
+      - ./mock_hr_data.csv:/app/mock_hr_data.csv
+    networks:
+      - agents-net
+
+networks:
+  agents-net:
+    external: true

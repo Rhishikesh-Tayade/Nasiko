@@ -1,0 +1,143 @@
+{
+    "protocolVersion": "0.2.9",
+    "name": "NovaTech HR Help Desk",
+    "description": "AI-powered help desk for NovaTech Solutions. Answers client and employee queries about the company — including products, services, HR policies, department contacts, and FAQs. Built with LangChain and LangGraph.",
+    "url": "http://localhost:5000/",
+    "preferredTransport": "JSONRPC",
+    "provider": {
+        "organization": "NovaTech Solutions",
+        "url": "https://github.com/novatech/hr-helpdesk-agent"
+    },
+    "iconUrl": "http://localhost:5000/icon.png",
+    "version": "1.0.0",
+    "documentationUrl": "http://localhost:5000/docs",
+    "capabilities": {
+        "streaming": false,
+        "pushNotifications": false,
+        "stateTransitionHistory": true,
+        "chat_agent": true
+    },
+    "securitySchemes": {},
+    "security": [],
+    "defaultInputModes": [
+        "text/plain"
+    ],
+    "defaultOutputModes": [
+        "text/plain"
+    ],
+    "skills": [
+        {
+            "id": "company-info",
+            "name": "company_information",
+            "description": "Provides general information about the company — overview, mission, vision, founding history, locations, and certifications.",
+            "tags": [
+                "company",
+                "overview",
+                "about"
+            ],
+            "examples": [
+                "What does NovaTech do?",
+                "Where is the company located?"
+            ],
+            "inputModes": [
+                "application/json",
+                "text/plain"
+            ],
+            "outputModes": [
+                "application/json",
+                "text/plain"
+            ]
+        },
+        {
+            "id": "products-services",
+            "name": "products_and_services",
+            "description": "Details about all company products and services including descriptions, pricing, and target audience.",
+            "tags": [
+                "products",
+                "services",
+                "pricing"
+            ],
+            "examples": [
+                "What products do you offer?",
+                "How much does CloudOps cost?"
+            ],
+            "inputModes": [
+                "application/json",
+                "text/plain"
+            ],
+            "outputModes": [
+                "application/json",
+                "text/plain"
+            ]
+        },
+        {
+            "id": "hr-policies",
+            "name": "hr_policies",
+            "description": "Explains company HR and workplace policies — leave, remote work, benefits, code of conduct, expense reimbursement, and performance reviews.",
+            "tags": [
+                "hr",
+                "policy",
+                "benefits",
+                "leave"
+            ],
+            "examples": [
+                "What is the leave policy?",
+                "What are the remote work rules?"
+            ],
+            "inputModes": [
+                "application/json",
+                "text/plain"
+            ],
+            "outputModes": [
+                "application/json",
+                "text/plain"
+            ]
+        },
+        {
+            "id": "contact-info",
+            "name": "contact_information",
+            "description": "Provides contact details for all company departments including HR, IT Support, Finance, Sales, Customer Support, Legal, and Marketing.",
+            "tags": [
+                "contact",
+                "support",
+                "department"
+            ],
+            "examples": [
+                "How do I contact HR?",
+                "What is the IT helpdesk email?"
+            ],
+            "inputModes": [
+                "application/json",
+                "text/plain"
+            ],
+            "outputModes": [
+                "application/json",
+                "text/plain"
+            ]
+        },
+        {
+            "id": "faq-search",
+            "name": "faq_search",
+            "description": "Searches the company FAQ database to answer common questions about careers, demos, refunds, discounts, integrations, onboarding, and compliance.",
+            "tags": [
+                "faq",
+                "help",
+                "questions"
+            ],
+            "examples": [
+                "How do I apply for a job?",
+                "Do you offer discounts for startups?"
+            ],
+            "inputModes": [
+                "application/json",
+                "text/plain"
+            ],
+            "outputModes": [
+                "application/json",
+                "text/plain"
+            ]
+        }
+    ],
+    "supportsAuthenticatedExtendedCard": false,
+    "signatures": []
+}

@@ -1,0 +1,134 @@
+{
+    "protocolVersion": "0.2.9",
+    "name": "HR Recruiter Agent – TalentFlow AI",
+    "description": "An intelligent HR recruiting assistant that guides recruiters through the complete hiring pipeline: JD drafting, approval, posting to job boards, resume analysis & scoring, shortlisting the top 5 candidates, and scheduling interviews – all powered by AI.",
+    "url": "http://localhost:5000/",
+    "preferredTransport": "JSONRPC",
+    "provider": {
+        "organization": "Nasiko AI Projects",
+        "url": "https://github.com/ashishsharma/nasiko"
+    },
+    "iconUrl": "http://localhost:5000/icon.png",
+    "version": "1.0.0",
+    "documentationUrl": "http://localhost:5000/docs",
+    "capabilities": {
+        "streaming": true,
+        "pushNotifications": false,
+        "stateTransitionHistory": true,
+        "chat_agent": false
+    },
+    "securitySchemes": {},
+    "security": [],
+    "defaultInputModes": [
+        "text/plain"
+    ],
+    "defaultOutputModes": [
+        "text/plain"
+    ],
+    "skills": [
+        {
+            "id": "generate-jd",
+            "name": "Generate Job Description",
+            "description": "Draft a professional Job Description from role requirements using AI.",
+            "tags": [
+                "hr",
+                "recruiting",
+                "job-description"
+            ],
+            "examples": [
+                "I need to hire a Senior Backend Developer with 5+ years of Python experience.",
+                "Draft a JD for a Product Manager role requiring Agile and stakeholder management."
+            ],
+            "inputModes": [
+                "text/plain"
+            ],
+            "outputModes": [
+                "text/plain"
+            ]
+        },
+        {
+            "id": "post-jd",
+            "name": "Post Job Description",
+            "description": "Post an approved Job Description to a job board / application form.",
+            "tags": [
+                "hr",
+                "recruiting",
+                "job-board"
+            ],
+            "examples": [
+                "The JD looks good, go ahead and post it.",
+                "Approved! Please publish the job description."
+            ],
+            "inputModes": [
+                "text/plain"
+            ],
+            "outputModes": [
+                "text/plain"
+            ]
+        },
+        {
+            "id": "analyze-resume",
+            "name": "Analyze Resume",
+            "description": "Extract structured candidate data from raw resume text and score against the JD.",
+            "tags": [
+                "hr",
+                "resume",
+                "analysis",
+                "scoring"
+            ],
+            "examples": [
+                "Here is a resume for the open role, please analyze it.",
+                "Score this candidate against the job description."
+            ],
+            "inputModes": [
+                "text/plain"
+            ],
+            "outputModes": [
+                "text/plain"
+            ]
+        },
+        {
+            "id": "shortlist-candidates",
+            "name": "Shortlist Candidates",
+            "description": "Rank all scored candidates and select the top 5 for interviews.",
+            "tags": [
+                "hr",
+                "recruiting",
+                "shortlist",
+                "ranking"
+            ],
+            "examples": [
+                "Show me the top 5 candidates.",
+                "Who should we interview?"
+            ],
+            "inputModes": [
+                "text/plain"
+            ],
+            "outputModes": [
+                "text/plain"
+            ]
+        },
+        {
+            "id": "schedule-interview",
+            "name": "Schedule Interview",
+            "description": "Schedule interviews for shortlisted candidates with proposed time slots.",
+            "tags": [
+                "hr",
+                "interview",
+                "scheduling"
+            ],
+            "examples": [
+                "Schedule interviews for the shortlisted candidates.",
+                "Set up interview slots for the top 5."
+            ],
+            "inputModes": [
+                "text/plain"
+            ],
+            "outputModes": [
+                "text/plain"
+            ]
+        }
+    ],
+    "supportsAuthenticatedExtendedCard": false,
+    "signatures": []
+}
